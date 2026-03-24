@@ -1,0 +1,31 @@
+body{
+    position:flex;
+    background-color:lime;
+
+}
+#class-btn{
+    position:flex;
+    background-color:black;
+    color:white;
+    border-radius:5px;
+    height:40px;
+    width:120x;
+    border-radius:20px;
+}
+#due-btn{
+    position:flex;
+    background-color:black;
+    color:white;
+    height:40px;
+    width:160px;
+    border-radius:20px;
+    }
+#email-btn{
+    position:flex;
+    background-color:black;
+    color:white;
+    border-radius:5px;
+    height:40px;
+    width:120x;
+    border-radius:20px;
+}

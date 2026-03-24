@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dash Board</title>
+</head>
+<link rel="stylesheet" href="test.css">
+<body>
+    <h1><i>Personal dash board</i></h1>
+    <h1>Computer Science</h1>
+    <br>
+    <button id="class-btn" onclick="window.location.href='classschedule.html'">Class Schedule</button> 
+    <button id="due-btn" onclick="window.location.href='DueDate.html'">Assignment Due Dates</button>
+    <button id="email-btn"onclick="window.location.href='emails.html'">Lecture Emails</button>
+    <button id="about-btn"onclick="window.location.href='about.html'">About</button>
+    <button id="books"onclick="window.location.href='books.html'">Prescribed Books</button>
+    
+    <div id="clock"></div>
+
+    <script>
+    function updateClock() {
+        const now = new Date();
+        document.getElementById("clock").innerHTML = 
+            now.toLocaleTimeString() + " | " + now.toDateString();
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+    </script>
+    
+
+
+
+</body>
+</html>
