@@ -1,0 +1,103 @@
+body{
+    position:flex;
+    background-color:blue;
+    
+}
+#kill-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    left:900px;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+}
+#king-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    left:900px;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+}
+#hi-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    left:900px;
+    border-radius:20px;
+}
+#lo-btn{
+    color:black;
+    background-color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+    
+}
+#hey-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    left:100px;
+    border-radius:20px;
+}
+#h-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+}
+#cos-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius: 20px;
+
+}
+#ict-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+    
+}
+#lee-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+    
+}
+#max-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:50px;
+    width:80px;
+    border-radius:20px;
+
+}
+#back-btn{
+    position:flex;
+    background-color: blue;
+    height:30px;
+    width:70px;
+    border-radius:20px;
+    left:200px;
+
+}

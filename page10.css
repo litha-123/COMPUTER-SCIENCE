@@ -1,0 +1,8 @@
+#back-btn{
+    background-color: black;
+    color:white;
+    position:flex;
+    height:40px;
+    width:80px;
+    border-radius:15px;
+}

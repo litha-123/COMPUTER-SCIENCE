@@ -1,0 +1,42 @@
+body {
+    display: flex;              /* Use flexbox for layout */
+    flex-wrap: wrap;            /* Allow wrapping */
+    justify-content: center;    /* Center horizontally */
+    align-items: center;        /* Center vertically */
+    min-height: 100vh;          /* Full viewport height */
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* Fun gradient */
+    font-family: Arial, sans-serif;
+  }
+  
+  button {
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+  }
+  
+  /* Hover effect */
+  button:hover {
+    background-color: #ff4081;  /* Bright pink on hover */
+    transform: scale(1.1);      /* Slight zoom */
+  }
+  
+  /* Special button styles */
+  #lo-btn {
+    background-color: white;
+    color: black;
+  }
+  
+  #back-btn {
+    background-color: #2196f3;
+    color: white;
+    height: 40px;
+    width: 90px;
+  }
+  
